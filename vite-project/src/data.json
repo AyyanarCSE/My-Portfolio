@@ -1,0 +1,12 @@
+{
+  "title": "Vite + React + Tailwind CSS",
+  "description": "A simple project setup using Vite, React, and Tailwind CSS.",
+  "features": [
+    "Fast development with Vite",
+    "Component-based architecture with React",
+    "Utility-first CSS with Tailwind CSS"
+  ],
+  "author": "Your Name",
+  "version": "1.0.0"
+}
+

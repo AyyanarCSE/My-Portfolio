@@ -1,0 +1,21 @@
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Whole window scrollbar */
+
+/* Chrome, Edge, Safari */
+html::-webkit-scrollbar {
+  width: 10px;
+}
+
+
+
+/* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #06b6d4 rgb(2, 63, 51);
+}

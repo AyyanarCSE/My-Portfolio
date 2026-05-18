@@ -1,0 +1,1 @@
+This project was built using React.js and includes basic React concepts such as useState, useEffect, props, conditional rendering, and array mapping using map(). The project follows a component-based structure and focuses on creating a responsive and interactive user interface using modern frontend technologies like React, JavaScript, HTML, CSS, and Tailwind CSS.
